@@ -1,6 +1,18 @@
 ---
 name: kling-video-generator
-description: Generate high-quality videos from text, images, or other videos using the Kling 3.0 Omni model. Use for text-to-video, image-to-video, video editing, and multi-shot video generation.
+description: Generate high-quality videos from text, images, or other videos using the Kling 3.0 Omni model. Covers text-to-video, image-to-video, video editing, video reference, multi-shot generation, and audio-synced video.
+version: 1.0.0
+metadata:
+  openclaw:
+    requires:
+      env:
+        - KLING_ACCESS_KEY
+        - KLING_SECRET_KEY
+      bins:
+        - python3
+    primaryEnv: KLING_ACCESS_KEY
+    emoji: "🎬"
+    homepage: https://github.com/wells1137/kling-video-generator
 ---
 
 # Kling 3.0 Omni Video Generator
