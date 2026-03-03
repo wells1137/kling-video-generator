@@ -124,3 +124,18 @@ MIT License — feel free to use, modify, and distribute.
 ---
 
 *Built and tested against Kling 3.0 Omni API — February 2026*
+
+
+---
+
+## Publishing to ClawHub
+
+To publish this skill to the [ClawHub registry](https://www.clawhub.ai), use the `clawhub` CLI:
+
+```bash
+# First, log in to ClawHub
+clawhub login
+
+# Then, publish the skill from its root directory
+clawhub publish . --slug kling-video-generator --name "Kling 3.0 Video Generator" --version 1.0.0 --changelog "Initial release based on extensive API testing"
+```
